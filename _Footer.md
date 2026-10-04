@@ -1,2 +1,1 @@
-what is the foot? 
-Can I comment causely?
+This is a foot. Can I comment causely?
